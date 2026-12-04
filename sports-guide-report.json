@@ -1,60 +1,60 @@
 {
-  "generatedAtUTC": "2026-12-04T17:48:09Z",
+  "generatedAtUTC": "2026-12-04T23:48:30Z",
   "channels": [
     {
       "number": 238,
       "name": "NBC NEWS NOW",
       "status": "VERIFIED_PROGRAMME",
-      "freshProgrammeCount": 54,
+      "freshProgrammeCount": 49,
       "reason": null
     },
     {
       "number": 239,
       "name": "ESPN 1",
       "status": "VERIFIED_PROGRAMME",
-      "freshProgrammeCount": 28,
+      "freshProgrammeCount": 25,
       "reason": null
     },
     {
       "number": 240,
       "name": "ESPN 2",
       "status": "VERIFIED_PROGRAMME",
-      "freshProgrammeCount": 34,
+      "freshProgrammeCount": 26,
       "reason": null
     },
     {
       "number": 241,
       "name": "ESPN 3",
       "status": "VERIFIED_PROGRAMME",
-      "freshProgrammeCount": 25,
+      "freshProgrammeCount": 19,
       "reason": null
     },
     {
       "number": 242,
       "name": "ESPN 4",
       "status": "VERIFIED_PROGRAMME",
-      "freshProgrammeCount": 31,
+      "freshProgrammeCount": 26,
       "reason": null
     },
     {
       "number": 243,
       "name": "ESPN 5",
       "status": "VERIFIED_PROGRAMME",
-      "freshProgrammeCount": 17,
+      "freshProgrammeCount": 15,
       "reason": null
     },
     {
       "number": 244,
       "name": "ESPN 6",
       "status": "VERIFIED_PROGRAMME",
-      "freshProgrammeCount": 22,
+      "freshProgrammeCount": 19,
       "reason": null
     },
     {
       "number": 245,
       "name": "ESPN 7",
       "status": "VERIFIED_PROGRAMME",
-      "freshProgrammeCount": 18,
+      "freshProgrammeCount": 20,
       "reason": null
     },
     {
@@ -75,28 +75,28 @@
       "number": 248,
       "name": "beIN SPORTS XTRA",
       "status": "VERIFIED_PROGRAMME",
-      "freshProgrammeCount": 66,
+      "freshProgrammeCount": 60,
       "reason": null
     },
     {
       "number": 249,
       "name": "RM TV",
       "status": "VERIFIED_PROGRAMME",
-      "freshProgrammeCount": 37,
+      "freshProgrammeCount": 34,
       "reason": null
     },
     {
       "number": 250,
       "name": "RM TV + 🇪🇸",
-      "status": "VERIFIED_PROGRAMME",
-      "freshProgrammeCount": 5,
-      "reason": null
+      "status": "UNKNOWN",
+      "freshProgrammeCount": 0,
+      "reason": "ValueError: No current or future schedule"
     },
     {
       "number": 251,
       "name": "FIFA+",
       "status": "VERIFIED_PROGRAMME",
-      "freshProgrammeCount": 40,
+      "freshProgrammeCount": 36,
       "reason": null
     },
     {
@@ -107,7 +107,12 @@
       "reason": null
     }
   ],
-  "failures": [],
+  "failures": [
+    {
+      "name": "RM TV + 🇪🇸",
+      "error": "ValueError: No current or future schedule"
+    }
+  ],
   "reviewedExclusions": [
     {
       "number": 240,
