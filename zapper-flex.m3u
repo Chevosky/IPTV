@@ -21,6 +21,8 @@ http://45.5.118.136:8888/play/a015/index.m3u8
 http://45.162.64.114/REDE_TV/index.m3u8
 #EXTINF:-1 tvg-chno="10" tvg-id="TVBrasil.br@SD" tvg-logo="https://tvbrasil.ebc.com.br/sites/default/themes/tvbrasil/img/logo_tvbrasil.png?v=20230801" group-title="Generalistas",TV Brasil
 https://tvbrasil-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-chno="1363" tvg-id="KNTV.us@HD" group-title="Generalistas",NBC Bay Area (KNTV 11)
+http://50.229.129.155/0.ts
 #EXTINF:-1 tvg-chno="11" tvg-id="Rai1.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rai_1_-_Logo_2016.svg/960px-Rai_1_-_Logo_2016.svg.png" group-title="Generalistas",Rai 1
 https://dash2.antik.sk/live/test_rai_uno_tizen/playlist.m3u8
 #EXTINF:-1 tvg-chno="12" tvg-id="Rai2.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/960px-Rai_2_-_Logo_2016.svg.png" group-title="Generalistas",Rai 2
@@ -223,6 +225,18 @@ http://45.5.118.136:8888/play/a0bf/index.m3u8
 http://45.5.118.136:8888/play/a003/index.m3u8
 #EXTINF:-1 tvg-chno="107" tvg-id="LasEstrellasLatinoamerica.LATAM@HD" group-title="Entretenimiento",Las Estrellas Latinoamérica
 http://45.5.118.136:8888/play/a00t/index.m3u8
+#EXTINF:-1 tvg-chno="1376" tvg-id="FoodNetwork.br@HD" group-title="Entretenimiento",Food Network Brasil
+https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8
+#EXTINF:-1 tvg-chno="1373" tvg-id="Bounce.us@HD" group-title="Entretenimiento",Bounce TV
+http://23.237.104.106:8080/USA_BOUNCE/index.m3u8
+#EXTINF:-1 tvg-chno="1367" tvg-id="TheNest.us@HD" group-title="Entretenimiento",The Nest
+https://fast-channels.sinclairstoryline.com/THENEST/index.m3u8
+#EXTINF:-1 tvg-chno="1366" tvg-id="FoodNetwork.us@HD" group-title="Entretenimiento",Food Network USA
+http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
+#EXTINF:-1 tvg-chno="1365" tvg-id="CookingChannel.us@HD" group-title="Entretenimiento",Cooking Channel USA
+http://23.237.104.106:8080/USA_COOKING/index.m3u8
+#EXTINF:-1 tvg-chno="1364" tvg-id="Bravo.us@HD" group-title="Entretenimiento",Bravo USA
+http://41.205.93.154/BRAVO/index.m3u8
 #EXTINF:-1 tvg-chno="108" tvg-id="UnivisionLatinoamerica.LATAM@HD" group-title="Entretenimiento",Univision Latinoamérica
 http://45.5.118.136:8888/play/a0pa/index.m3u8
 #EXTINF:-1 tvg-chno="109" tvg-id="UniversalTVLatinoamerica.LATAM@SD" group-title="Entretenimiento",Universal TV Latinoamérica
@@ -430,6 +444,12 @@ http://45.162.64.114/TNT_NOVELAS/index.m3u8
 https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8
 #EXTINF:-1 tvg-chno="210" tvg-id="MegaFiccion.cl@SD" tvg-logo="https://i.imgur.com/aQdhJie.png" group-title="Series",Mega Ficcion
 http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
+#EXTINF:-1 tvg-chno="1372" tvg-id="SYFY.us@HD" group-title="Series",Syfy USA
+http://23.237.104.106:8080/USA_SYFY/index.m3u8
+#EXTINF:-1 tvg-chno="1369" tvg-id="IONMystery.us@HD" group-title="Series",ION Mystery
+https://bdd9b4ef.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fSU9OTXlzdGVyeV9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-chno="1368" tvg-id="WeTV.us@HD" group-title="Series",WE tv USA
+http://23.237.104.106:8080/USA_WE_TV/index.m3u8
 #EXTINF:-1 tvg-chno="211" tvg-id="13T.cl@SD" tvg-logo="https://i.imgur.com/csBNi2L.png" group-title="Series",13T
 https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8
 #EXTINF:-1 tvg-chno="212" tvg-id="TVIFiccao.pt@SD" tvg-logo="https://cdn.iol.pt/img/logostvi/branco/tvificcao.png" group-title="Series",TVI Ficcao
@@ -670,6 +690,10 @@ http://45.5.118.136:8888/play/a0ow/index.m3u8
 http://45.5.118.136:8888/play/a00y/index.m3u8
 #EXTINF:-1 tvg-chno="330" tvg-id="GoldenEdge.LATAM@HD" group-title="Películas",Golden Edge
 http://45.5.118.136:8888/play/a010/index.m3u8
+#EXTINF:-1 tvg-chno="1371" tvg-id="HallmarkChannel.us@HD" group-title="Películas",Hallmark Channel
+http://23.237.104.27:8080/USA_HALLMARK/index.m3u8
+#EXTINF:-1 tvg-chno="1370" tvg-id="HallmarkMystery.us@HD" group-title="Películas",Hallmark Mystery
+http://41.205.93.154/HALLMARK/index.m3u8
 #EXTINF:-1 tvg-chno="331" tvg-id="GoldenPremier2.LATAM@HD" group-title="Películas",Golden Premier 2
 http://45.5.118.136:8888/play/a0hb/index.m3u8
 #EXTINF:-1 tvg-chno="332" tvg-id="DePelicula.MX@HD" group-title="Películas",De Película
@@ -1033,6 +1057,8 @@ https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master
 https://jmp2.uk/plu-604b91e0692f770007d9f33f.m3u8
 #EXTINF:-1 tvg-chno="511" tvg-id="DeejayTV.it@SD" tvg-logo="https://i.imgur.com/YV27Chs.png" group-title="Música",Deejay TV
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8
+#EXTINF:-1 tvg-chno="1374" tvg-id="VH1.us@HD" group-title="Música",VH1 USA
+http://23.237.104.106:8080/USA_VH1/index.m3u8
 #EXTINF:-1 tvg-chno="512" tvg-id="Radiofreccia.it@SD" tvg-logo="https://i.imgur.com/RxeRlar.png" group-title="Música",Radiofreccia
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist_video.m3u8
 #EXTINF:-1 tvg-chno="513" tvg-id="Bandamax.mx@SD" tvg-logo="https://i.imgur.com/4DfnOTA.png" group-title="Música",Bandamax
@@ -1362,6 +1388,8 @@ https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
 https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 #EXTINF:-1 tvg-chno="675" tvg-id="AgroMais.br@SD" tvg-logo="https://i.imgur.com/sFcOZeo.png" group-title="Regionales",AgroMais
 http://45.162.64.114/AGROMAIS/index.m3u8
+#EXTINF:-1 tvg-chno="1375" tvg-id="3ABNLatino.us@HD" group-title="Regionales",3ABN Latino
+https://3abn.bozztv.com/3abn2/Lat_live/smil:Lat_live.smil/playlist.m3u8
 #EXTINF:-1 tvg-chno="676" tvg-id="TVSenado.br@SD" tvg-logo="https://i.imgur.com/duy6waL.png" group-title="Regionales",TV Senado
 http://45.162.64.114/TV_SENADO/index.m3u8
 #EXTINF:-1 tvg-chno="677" tvg-id="AmericaParaguay.py@SD" tvg-logo="https://i.imgur.com/rCEu3fM.png" group-title="Regionales",America Paraguay
